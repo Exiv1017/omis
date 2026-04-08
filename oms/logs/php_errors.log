@@ -1,0 +1,62 @@
+[17-Feb-2026 10:07:26 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:26 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:07:30 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:08:07 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 10:08:07 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[17-Feb-2026 14:35:42 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_2` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 14:35:44 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_1` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 14:37:21 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_2` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 14:37:43 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_2` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 14:37:46 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_1` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 14:38:59 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_1` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 15:31:40 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_2` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[17-Feb-2026 15:31:43 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`omis_db`.`communications`, CONSTRAINT `communications_ibfk_1` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in C:\xampp\htdocs\oms\admin\api\user_api.php:138
+Stack trace:
+#0 C:\xampp\htdocs\oms\admin\api\user_api.php(138): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\oms\admin\api\user_api.php on line 138
+[24-Feb-2026 04:08:19 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[24-Feb-2026 04:08:19 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[24-Feb-2026 04:10:18 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[24-Feb-2026 04:10:18 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:01 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:01 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Warning:  Undefined array key "position" in C:\xampp\htdocs\oms\dashboard.php on line 49
+[04-Mar-2026 14:11:02 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\oms\dashboard.php on line 49

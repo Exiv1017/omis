@@ -1,0 +1,9 @@
+Options -Indexes
+Order Allow,Deny
+Allow from all
+
+# Block if not an AJAX/API request (extra layer)
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
